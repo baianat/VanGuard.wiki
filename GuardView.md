@@ -17,7 +17,7 @@ GuardView can be used as same as native EditTexts.
 ```
 
 <p align="center">
-  <img src="https://github.com/O-labib/VanGuard/blob/master/app/src/main/res/drawable/gif_fancy_basic.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_fancy_basic.gif">
 </p>
  
 
@@ -35,7 +35,7 @@ GuardView can be used as same as native EditTexts.
             .create()
 ```
 <p align="center">
-  <img src="https://github.com/O-labib/VanGuard/blob/master/app/src/main/res/drawable/gif_async_fancy.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_async_fancy.gif">
 </p>
 
 ## Example 3: Static Validation
@@ -55,7 +55,7 @@ GuardView can be used as same as native EditTexts.
 ```
 
 <p align="center">
-  <img src="https://github.com/O-labib/VanGuard/blob/master/app/src/main/res/drawable/gif_fancy_date_picker.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_fancy_date_picker.gif">
 </p>
 
 # Customization
