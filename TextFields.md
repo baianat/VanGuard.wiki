@@ -14,7 +14,7 @@
 * ###  Text validation works based on the following model:
 
 <p align="center">
-  <img src="https://github.com/O-labib/VanGuard/blob/master/app/src/main/res/drawable/gif_model.gif">
+  <img src="https://github.com/bainat/VanGuard/blob/master/app/src/main/res/drawable/gif_model.gif">
 </p>
  
 
