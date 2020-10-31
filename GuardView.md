@@ -71,8 +71,8 @@ GuardView can be used as same as native EditTexts.
 | errorColor  | Color of error message | Red |
 | helperColor  | Color of helper message | Gray |
 | showValidationIcon  | Should show icons based on the validation state | true |
-| errorIcon  | Icon shown when text is invalid | ![alt text](https://github.com/O-labib/VanGuard/blob/master/vanguard/src/main/res/drawable/ic_invalid_png.png) |
-| validIcon  | Icon shown when text is valid | ![alt text](https://github.com/O-labib/VanGuard/blob/master/vanguard/src/main/res/drawable/ic_valid_png.png) |
+| errorIcon  | Icon shown when text is invalid | ![alt text](https://github.com/baianat/VanGuard/blob/main/vanguard/src/main/res/drawable/ic_invalid_png.png) |
+| validIcon  | Icon shown when text is valid | ![alt text](https://github.com/baianat/VanGuard/blob/main/vanguard/src/main/res/drawable/ic_valid_png.png) |
 | iconPosition  | Position of validation icon | top |
 | iconOffset  | Offset of the icon from left | 0.85 |
 | backgroundMode  | Is underlined or outlined | outlined |
