@@ -12,4 +12,4 @@
 - [SeekBars](https://github.com/baianat/VanGuard/wiki/SeekBars)
 
 **Guard View**
-- [Guard View](https://github.com/baianat/VanGuard/wiki/TextFields)
+- [Guard View](https://github.com/baianat/VanGuard/wiki/GuardView)
