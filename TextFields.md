@@ -14,7 +14,7 @@
 * ###  Text validation works based on the following model:
 
 <p align="center">
-  <img src="https://github.com/baianat/VanGuard/blob/master/app/src/main/res/drawable/gif_model.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_model.gif">
 </p>
  
 
@@ -60,7 +60,7 @@
   ``` 
 
 <p align="center">
-  <img src="https://github.com/baianat/VanGuard/blob/master/app/src/main/res/drawable/gif_asycn_native.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_asycn_native.gif">
 </p>
 
 ### Note:
@@ -89,7 +89,7 @@ This way when the field is empty, it's valid by default! Otherwise, the text is 
   Example may be a TextView that displays a date picked from a date picker dialog.
   
 <p align="center">
-  <img src="https://github.com/baianat/VanGuard/blob/master/app/src/main/res/drawable/gif_native_date_picker.gif">
+  <img src="https://github.com/baianat/VanGuard/blob/main/app/src/main/res/drawable/gif_native_date_picker.gif">
 </p>
 
  You can validate such a case as follows..
